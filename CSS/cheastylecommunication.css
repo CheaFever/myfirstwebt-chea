@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+:root {
+    --pink: #ff4d6d;
+}
+
+.navbar {
+    background-color: var(--pink);
+}
+.navbar-nav .nav-item {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.dropdown-menu {
+    border-radius: 10px;
+}
+.navbar-toggler {
+  margin-left: 11px;
+  font-size: 14px;
+}
+
+.navbar-nav i {
+    transition: transform 0.3s ease;
+    font-size: 35px;
+    list-style-type: none;
+    gap:1;
+}
+
+.nav-item {
+  margin-left: 18px;
+}
+
+li{
+     list-style-type: none;}
+
+#cart-count{
+ margin-top: 0%;
+  font-size: 12px;
+padding: 2px;
+text-align: center;
+width: 20px;
+height: 20px;
+background-color: red;
+border-radius: 50%;
+color: aliceblue;
+position: absolute;
+}
+.navbar-nav i:hover {
+    transform: scale(1.2);
+}
+/* end nav style */
+/* title style */
+.Title{
+  text-align: center;
+  color: palevioletred;
+  margin-top: 5%;
+  
+}
+/* style backround */
+.background {
+  height: 80vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("../images/comunictiondevieBck.png") center/cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+.background3 {
+  height: 80vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("../images/Latopbck.jpg") center/cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+/* Title */
+.background h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Shop Now Button */
+.shopnow {
+  background-color: #ff69b4; /* pink */
+  color: white;
+  padding: 12px 30px;
+  border-radius: 999px; /* oval */
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.shopnow:hover {
+  background-color: #e7549b;
+  transform: scale(1.05);
+  color: white;
+}
+/* .search-box */
+
+.search-box {
+  display: flex;
+  justify-content: center;   /* ចំកណ្ដាល */
+  align-items: center;
+  margin-top: 9%;
+}
+
+.search-box input {
+  width: 350px;   /* បន្តប្រវែង input */
+}
+/* .End search-box */
+/* end stylebackrond */
+/* product style */
+.stars {
+    color: gold;   /* pink/red like the photo */
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.product-name {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+img:hover {
+    transform: scale(1.1) translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+a{
+    text-decoration: none;
+}
+.wishlist-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wishlist-icon.active {
+  color: red;
+}
+
+.product-box {
+  margin-bottom: 30px;
+}
+.product-card {
+  text-align: center;
+}
+.product-box {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-box img {
+  height: 180px;
+  object-fit: contain;
+}
+
+.product-card {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.add-to-cart {
+  width: auto;
+  align-self: center;
+  background-color: var(--pink);
+}
+
+/* end product style */
+/* foote style */
+
+.footer {
+      margin-top: 5%;
+
+    background: #ffffff;
+    border-top: 1px solid #eee;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer-col h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.footer-col p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #555;
+}
+
+.footer-col ul li a:hover {
+    color: #f5b400;
+}
+
+.contact-list li i {
+    margin-right: 10px;
+    color: #555;
+}
+
+.newsletter {
+    display: flex;
+    margin: 15px 0;
+}
+
+.newsletter input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 12px 20px;
+    border: none;
+    background: #f5b400;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.social-title {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+}
+
+.social-icons .rss { background: #f5b400; }
+.social-icons .youtube { background: #ff0000; }
+.social-icons .facebook { background: #3b5998; }
+.social-icons .twitter { background: #1da1f2; }
+.social-icons .instagram { background: #8a3ab9; }
+
+/* 📱 Responsive */
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* End Outteam style */
+/* Tablet */
+@media (max-width: 992px) {
+  .slider-title {
+    font-size: 2rem;
+  }
+}
+.icon a{
+  text-decoration: none;
+  color:aliceblue
+}
+/* title style */
+.Title{
+  text-align: center;
+  color: palevioletred;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+
+/* end footer */
+@media only screen and (max-width: 600px) {
+   .search-box input {
+  width: 250px;   /* បន្តប្រវែង input */
+}
+}
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+
+   
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+
+    
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+
+}
+
+
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+
+}
